@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaWeb Studio - Desarrollo de Aplicaciones Web</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Estilos CSS3 personalizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header text-center p-3 py-md-4">
+        <div class="container">
+            <h1 class="mb-2">NovaWeb Studio: Soluciones Digitales y Desarrollo Web</h1>
+            <p class="lead mb-0 text-light opacity-75">
+                Proyecto Integrador U1 (Avance 4/4) — Diseño Responsivo con HTML5, CSS3 y Bootstrap
+            </p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top" aria-label="Menú principal">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">
+                <i class="bi bi-code-slash text-info me-2"></i>NovaWeb Studio
+            </a>
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Mostrar u ocultar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios o Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#video">Video</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+        <!-- Sección Inicio -->
+        <section id="inicio" class="mb-5">
+            <article class="hero-box p-3 p-md-5 text-center m-3">
+                <span class="badge text-bg-primary mb-3 px-3 py-2">Desarrollo Web Moderno</span>
+                <h2 class="display-6 fw-bold mb-3">Bienvenidos a NovaWeb Studio</h2>
+                <p class="lead text-secondary mx-auto mb-4" style="max-width: 760px;">
+                    Presentamos nuestra plataforma institucional dedicada al diseño y construcción de sitios y
+                    aplicaciones web modernas. Aquí encontrarás información sobre nuestro propósito, los servicios
+                    que ofrecemos para impulsar emprendimientos digitales y nuestros canales de contacto directo.
+                </p>
+                <div class="d-flex flex-wrap justify-content-center gap-3 hero-actions">
+                    <a href="#servicios" class="btn btn-primary btn-lg px-4">
+                        <i class="bi bi-grid-fill me-2"></i>Ver Servicios
+                    </a>
+                    <a href="#contacto" class="btn btn-outline-primary btn-lg px-4">
+                        <i class="bi bi-envelope-fill me-2"></i>Contáctanos
+                    </a>
+                </div>
+            </article>
+        </section>
+
+        <!-- Sección Quiénes Somos -->
+        <section id="quienes-somos" class="mb-5 py-3">
+            <h2 class="section-title">Quiénes Somos</h2>
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-lg-7">
+                    <p class="text-secondary">
+                        NovaWeb Studio es un emprendimiento tecnológico ecuatoriano especializado en el diseño y
+                        desarrollo de aplicaciones web modernas, accesibles y orientadas a resultados para pequeñas y
+                        medianas empresas. Nuestro proyecto nació con el propósito de impulsar la transformación digital
+                        de negocios locales que necesitan una presencia sólida en internet, combinando buenas prácticas
+                        de programación, estándares abiertos de HTML5 y una arquitectura clara de contenidos. Creemos
+                        firmemente que cada institución o comercio merece una plataforma rápida, segura y fácil de
+                        navegar desde cualquier dispositivo, ya sea computadora, tableta o teléfono móvil. A través de un
+                        acompañamiento cercano, analizamos las necesidades reales de cada cliente para transformar sus
+                        ideas en sitios web institucionales, catálogos en línea y sistemas de información eficientes que
+                        fortalezcan la relación con sus usuarios y generen nuevas oportunidades de crecimiento.
+                    </p>
+                </div>
+                <div class="col-12 col-lg-5 text-center">
+                    <figure class="project-figure m-0">
+                        <img
+                            src="img/proyecto-web.svg"
+                            alt="Ilustración del proyecto de desarrollo web en NovaWeb Studio"
+                            class="img-fluid rounded"
+                            width="560"
+                            height="315">
+                        <figcaption class="small text-muted mt-2">
+                            NovaWeb Studio — Arquitectura web con HTML5, CSS3 y Bootstrap.
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Servicios o Productos -->
+        <section id="servicios" class="mb-5 py-3">
+            <h2 class="section-title text-center">Servicios o Productos</h2>
+            <p class="text-center text-secondary mb-4">
+                Portafolio de soluciones web diseñadas para emprendimientos, instituciones y comercios.
+            </p>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card service-card h-100 p-3">
+                        <div class="card-body d-flex flex-column">
+                            <i class="bi bi-laptop service-icon mb-3"></i>
+                            <h3 class="card-title h5 fw-bold">Sitios Web Institucionales</h3>
+                            <p class="card-text text-secondary flex-grow-1">
+                                Diseño y desarrollo de sitios web corporativos con HTML5 semántico, CSS3 y diseño
+                                adaptable a cualquier pantalla.
+                            </p>
+                            <a href="#contacto" class="btn btn-outline-primary btn-sm mt-2 align-self-start">Solicitar información</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card service-card h-100 p-3">
+                        <div class="card-body d-flex flex-column">
+                            <i class="bi bi-rocket-takeoff service-icon mb-3"></i>
+                            <h3 class="card-title h5 fw-bold">Landing Pages</h3>
+                            <p class="card-text text-secondary flex-grow-1">
+                                Creación de páginas de aterrizaje enfocadas en presentar productos, campañas y captar
+                                nuevos clientes para emprendimientos.
+                            </p>
+                            <a href="#contacto" class="btn btn-outline-primary btn-sm mt-2 align-self-start">Solicitar información</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card service-card h-100 p-3">
+                        <div class="card-body d-flex flex-column">
+                            <i class="bi bi-bag-check service-icon mb-3"></i>
+                            <h3 class="card-title h5 fw-bold">Catálogos Digitales</h3>
+                            <p class="card-text text-secondary flex-grow-1">
+                                Implementación de catálogos digitales organizados para mostrar productos y servicios de
+                                forma clara y atractiva.
+                            </p>
+                            <a href="#contacto" class="btn btn-outline-primary btn-sm mt-2 align-self-start">Solicitar información</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-6">
+                    <article class="card service-card h-100 p-3">
+                        <div class="card-body d-flex flex-column">
+                            <i class="bi bi-speedometer2 service-icon mb-3"></i>
+                            <h3 class="card-title h5 fw-bold">Optimización y SEO Inicial</h3>
+                            <p class="card-text text-secondary flex-grow-1">
+                                Optimización básica de estructura web, accesibilidad, rendimiento y buenas prácticas para
+                                buscadores.
+                            </p>
+                            <a href="#contacto" class="btn btn-outline-primary btn-sm mt-2 align-self-start">Solicitar información</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-12 col-lg-6">
+                    <article class="card service-card h-100 p-3">
+                        <div class="card-body d-flex flex-column">
+                            <i class="bi bi-tools service-icon mb-3"></i>
+                            <h3 class="card-title h5 fw-bold">Mantenimiento y Soporte Web</h3>
+                            <p class="card-text text-secondary flex-grow-1">
+                                Actualización continua de contenidos, mejoras visuales y soporte técnico para mantener tu
+                                sitio siempre operativo.
+                            </p>
+                            <a href="#contacto" class="btn btn-outline-primary btn-sm mt-2 align-self-start">Solicitar información</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="card mt-4 p-3 border-0 shadow-sm">
+                <div class="card-body">
+                    <h3 class="h6 fw-bold text-uppercase text-primary mb-2">Resumen del Portafolio</h3>
+                    <ul class="mb-0 text-secondary">
+                        <li>Diseño y desarrollo de sitios web institucionales con HTML5 semántico.</li>
+                        <li>Creación de páginas de aterrizaje (landing pages) para emprendimientos y comercios.</li>
+                        <li>Implementación de catálogos digitales de productos y servicios.</li>
+                        <li>Optimización básica de estructura web, accesibilidad y SEO inicial.</li>
+                        <li>Mantenimiento, actualización de contenidos y soporte técnico web.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Video -->
+        <section id="video" class="mb-5 py-3">
+            <h2 class="section-title text-center">Video Relacionado con el Proyecto</h2>
+            <p class="text-center text-secondary mb-4">
+                Conoce más sobre la estructura básica de HTML5, semántica y desarrollo web moderno:
+            </p>
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-8">
+                    <div class="ratio ratio-16x9 video-wrapper">
+                        <iframe
+                            src="https://www.youtube.com/embed/3nYLTiY5skU"
+                            title="Curso de HTML5: SEO, semántica y estructura"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="text-center mt-3">
+                        <a
+                            href="https://www.youtube.com/watch?v=3nYLTiY5skU"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-outline-danger btn-sm">
+                            <i class="bi bi-youtube me-1"></i>Ver video directamente en YouTube
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto" class="mb-4 py-3">
+            <h2 class="section-title text-center">Contacto</h2>
+            <div class="row g-4">
+                <!-- Datos de contacto y redes -->
+                <div class="col-12 col-lg-5">
+                    <div class="contact-card p-3 p-md-4 h-100">
+                        <h3 class="h5 fw-bold mb-3">Información Directa</h3>
+                        <address class="mb-4">
+                            <p class="mb-2">
+                                <i class="bi bi-envelope-fill text-primary me-2"></i>
+                                <strong>Correo electrónico:</strong><br>
+                                <a href="mailto:mr.cahuasquih@uea.edu.ec" class="text-decoration-none">mr.cahuasquih@uea.edu.ec</a>
+                            </p>
+                            <p class="mb-2">
+                                <i class="bi bi-telephone-fill text-primary me-2"></i>
+                                <strong>Teléfono:</strong><br>
+                                <a href="tel:+593990000000" class="text-decoration-none">+593 99 000 0000</a>
+                            </p>
+                            <p class="mb-0">
+                                <i class="bi bi-geo-alt-fill text-primary me-2"></i>
+                                <strong>Dirección:</strong><br>
+                                Av. Principal y Calle Tecnología, Puyo, Pastaza, Ecuador
+                            </p>
+                        </address>
+
+                        <h4 class="h6 fw-bold mb-3">Canales y Redes Sociales</h4>
+                        <div class="d-flex flex-wrap gap-2 social-links">
+                            <a href="mailto:mr.cahuasquih@uea.edu.ec" class="btn btn-primary btn-sm social-btn">
+                                <i class="bi bi-envelope me-1"></i>Correo
+                            </a>
+                            <a href="https://github.com/Rodrigo2461" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm social-btn">
+                                <i class="bi bi-github me-1"></i>GitHub
+                            </a>
+                            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm social-btn">
+                                <i class="bi bi-facebook me-1"></i>Facebook
+                            </a>
+                            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger btn-sm social-btn">
+                                <i class="bi bi-instagram me-1"></i>Instagram
+                            </a>
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm social-btn">
+                                <i class="bi bi-linkedin me-1"></i>LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario de contacto -->
+                <div class="col-12 col-lg-7">
+                    <div class="contact-card p-3 p-md-4 h-100">
+                        <h3 class="h5 fw-bold mb-3">Envíanos un Mensaje</h3>
+                        <form id="contactForm" onsubmit="event.preventDefault(); document.getElementById('formFeedback').classList.remove('d-none'); this.reset();">
+                            <div class="row g-3">
+                                <div class="col-12 col-md-6">
+                                    <label for="nombre" class="form-label fw-semibold">Nombre completo</label>
+                                    <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Ej. Miguel Cahuasqui" required>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label for="correo" class="form-label fw-semibold">Correo electrónico</label>
+                                    <input type="email" class="form-control" id="correo" name="correo" placeholder="nombre@correo.com" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="asunto" class="form-label fw-semibold">Asunto</label>
+                                    <input type="text" class="form-control" id="asunto" name="asunto" placeholder="Consulta sobre sitio web institucional" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="mensaje" class="form-label fw-semibold">Mensaje</label>
+                                    <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu proyecto..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary px-4">
+                                        <i class="bi bi-send-fill me-2"></i>Enviar mensaje
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                        <div id="formFeedback" class="alert alert-success mt-3 mb-0 d-none" role="alert">
+                            ¡Mensaje enviado correctamente! Gracias por comunicarte con NovaWeb Studio.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Información complementaria fuera de main -->
+    <aside class="container my-4">
+        <div class="aside-panel p-3 p-md-4 m-3">
+            <div class="row align-items-center g-3">
+                <div class="col-12 col-md-6">
+                    <h2 class="h5 fw-bold mb-1">
+                        <i class="bi bi-clock-fill text-primary me-2"></i>Horarios de Atención
+                    </h2>
+                    <p class="mb-0 text-secondary">Lunes a viernes de 08:00 a 17:00.</p>
+                </div>
+                <div class="col-12 col-md-6">
+                    <h2 class="h5 fw-bold mb-1">
+                        <i class="bi bi-stars text-primary me-2"></i>Promoción Vigente
+                    </h2>
+                    <p class="mb-0 text-secondary">
+                        Diagnóstico inicial gratuito de estructura HTML5 y diseño responsivo para emprendimientos locales.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <footer class="site-footer text-center p-3 mt-5">
+        <div class="container">
+            <p class="mb-1 fw-semibold">
+                Realizado por: Miguel Cahuasqui | Grupo 8
+            </p>
+            <p class="mb-0 small">
+                Asignatura: 2627 - Desarrollo de Aplicaciones Web (C) | Año: 2026
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
